@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Aela",
+    "race": "Elf",
+    "class": "Ranger",
+    "stats": {
+      "strength": 10,
+      "dexterity": 16,
+      "constitution": 12,
+      "intelligence": 13,
+      "wisdom": 14,
+      "charisma": 9
+    }
+  },
+  {
+    "name": "Dorn",
+    "race": "Dwarf",
+    "class": "Fighter",
+    "stats": {
+      "strength": 17,
+      "dexterity": 9,
+      "constitution": 16,
+      "intelligence": 8,
+      "wisdom": 11,
+      "charisma": 8
+    }
+  },
+  {
+    "name": "Lyra",
+    "race": "Human",
+    "class": "Mage",
+    "stats": {
+      "strength": 8,
+      "dexterity": 12,
+      "constitution": 10,
+      "intelligence": 18,
+      "wisdom": 15,
+      "charisma": 11
+    }
+  }
+]
