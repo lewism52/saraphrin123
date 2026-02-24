@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saraphrin</title>
+  <!-- Minimal stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Saraphrin</h1>
+
+  <!-- Character selection dropdown -->
+  <label for="character-select">Choose a character:</label>
+  <select id="character-select">
+    <!-- Blank default option; characters are added by game.js -->
+    <option value="">— select —</option>
+  </select>
+
+  <!-- Stats panel; hidden until a character is chosen (see game.js) -->
+  <div id="stats"></div>
+
+  <!-- Game logic -->
+  <script src="game.js"></script>
+
+</body>
+</html>

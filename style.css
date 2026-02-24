@@ -1,0 +1,68 @@
+/* Saraphrin – minimal styles */
+
+/* Basic page reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: #1a1a2e;
+  color: #e0e0e0;
+  padding: 2rem;
+}
+
+h1 {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  color: #c9a84c;
+}
+
+/* Dropdown label and select */
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+select {
+  padding: 0.4rem 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #c9a84c;
+  background: #16213e;
+  color: #e0e0e0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Stats display area */
+#stats {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 1px solid #c9a84c;
+  border-radius: 4px;
+  background: #16213e;
+  max-width: 360px;
+  /* Hidden until a character is chosen */
+  display: none;
+}
+
+#stats h2 {
+  margin-bottom: 0.75rem;
+  color: #c9a84c;
+}
+
+#stats p {
+  margin-bottom: 0.4rem;
+}
+
+#stats ul {
+  list-style: none;
+  padding-left: 0.5rem;
+}
+
+#stats ul li {
+  padding: 0.2rem 0;
+}
